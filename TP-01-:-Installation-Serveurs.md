@@ -1,47 +1,57 @@
-# TP 01 : Installation de Serveurs sur Linux Debian via VirtualBox
+# TP 01 : Installation Serveurs
 
-## 1. Installation Machine Virtuelle
+## 1. Installation Machine virtuelle
 
-### 1.1 Debian et supports d’installation
+### 1.1 Debian et supports d’intallation
 
-Nous avons choisi la distribution Debian stable, nommée "bookworm" (version 12), pour ce TP. J'ai appris que Debian a toujours trois versions - stable, testing, et unstable. Les noms de ces versions sont inspirés des personnages du film Toy Story.
+La distribution Debian stable, surnommée "bookworm" (version 12), a été sélectionnée pour ce TP. Il a été découvert que Debian maintient toujours trois éditions - stable, testing, et unstable. Les noms de ces éditions sont tirés des caractères du film Toy Story.
 
 ### 1.2 Récupération Installeur
 
-Pour obtenir l'ISO minimal nécessaire à l'installation, j'ai navigué vers le mirroir Debian à `ftp.lip6.fr/pub/linux/distributions/debian/`. J'ai remplacé les placeholders dans l'URL donnée dans l'énoncé pour atteindre le dossier contenant l'ISO minimal (`mini.iso`), qui est d'environ 62Mo.
+Afin de récupérer l'ISO minimal requis pour l'installation, une navigation a été effectuée vers le miroir Debian à `ftp.lip6.fr/pub/linux/distributions/debian/`. Les placeholders dans l'URL fournie dans l'instruction ont été remplacés pour accéder au dossier hébergeant l'ISO minimal (`mini.iso`), qui pèse environ 62Mo.
 
-`(https://ftp.lip6.fr/pub/linux/distributions/debian/dists/bookworm/main/installer-amd64/current/images/netboot/)`
+[Download Link](https://ftp.lip6.fr/pub/linux/distributions/debian/dists/bookworm/main/installer-amd64/current/images/netboot/)
 
-### 1.3 Lancement machine virtuelle
-La machine virtuelle "LicencePro2023" existait déjà, je l'ai donc lancée et procédé à la configuration de la mini.iso en démarrant cette VM depuis une console de terminal en utilisant la commande `Vbox LicencePro2023`.
+### 1.3  Lancement machine virtuelle
+
+La machine virtuelle nommée "LicencePro2023" étant déjà créée, elle a été lancée et la configuration du mini.iso a été effectuée en déclenchant cette VM depuis une console de terminal avec la commande `Vbox LicencePro2023`.
 
 ### 1.4 Installation
-J'ai suivi les étapes de l'installeur comme indiqué dans l'énoncé, en choisissant les options "Expert Install", configurant la langue, la géographie, et les locales, et en créant des partitions comme spécifié. L'installation du système de base et du kernel a pris un certain temps.
+
+Les directives de l'installateur ont été suivies comme mentionné dans l'instruction, avec la sélection des options "Expert Install", la configuration de la langue, de la région, et des locales, et l'établissement des partitions comme indiqué. L'installation du système de base et du kernel a occupé un moment.
 
 ## 2. Post-Installation
 
-### 2.1 Configuration SSH
-Connecté en tant que root, j'ai installé SSH en utilisant les commandes `apt search` et `apt install`. J'ai ensuite modifié la configuration SSH pour permettre les connexions root distantes avec un mot de passe.
+### 2.1 configuration ssh
 
-### 2.2 Connexion
-J'ai pu me connecter à la machine virtuelle depuis ma machine hôte, ce qui a facilité le copier-coller pour mon rapport.
+En se connectant comme root, SSH a été installé avec les commandes `apt search` et `apt install`. La configuration SSH a ensuite été modifiée pour autoriser les accès root distants avec un mot de passe.
+
+### 2.2 connection
+
+Une connexion à la machine virtuelle depuis la machine hôte a été établie, facilitant ainsi le copier-coller pour le rapport.
 
 ### 2.3 Nombre de paquets
-J'ai vérifié le nombre de paquets installés avec la commande `dpkg -l | wc -l` et confirmé que 320 paquets étaient installés.
 
-### 2.4 Utilisation de l'espace
-La commande `df -h` a montré que moins de 1 Go d'espace était utilisé pour la racine (/).
+Le nombre de paquets installés a été vérifié avec la commande `dpkg -l | wc -l`, confirmant que 320 paquets étaient installés.
 
-### 2.5 Analyse des commandes
-J'ai exécuté et analysé les commandes fournies pour afficher les informations système, telles que le nom de la machine, le domaine, et l'emplacement des dépôts.
+### 2.4 Space Usage
 
-## 3. Aller Plus Loin
+La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consommé pour la racine (/).
 
-### 3.1 Installation Automatique (Preseed)
-Preseed est un mécanisme qui permet de répondre automatiquement aux questions posées pendant le processus d'installation, ce qui permet d'automatiser l'installation de Debian.
+### 2.5  a indiquer dans le rendu et expliquer les commandes et le resultat obtenu
 
-### 3.2 Mode de secours
-Si vous oubliez votre mot de passe root, vous pouvez redémarrer en mode single user (mode de secours) et utiliser la commande `passwd` pour changer le mot de passe root.
+Les commandes fournies ont été exécutées et examinées pour afficher les détails système, tels que le nom de la machine, le domaine, et la localisation des dépôts.
 
-### 3.3 Redimensionnement de partition
-Pour redimensionner la partition racine sans réinstaller, on peut utiliser un outil comme GParted. Il est recommandé de faire une sauvegarde des données avant de procéder au redimensionnement.
+## 3. aller plus loin
+
+### 3.1 installation automatique
+
+Preseed est un dispositif permettant de fournir des réponses automatiques aux interrogations posées durant l'installation, facilitant ainsi l'automatisation de l'installation de Debian.
+
+### 3.2 rescue mode
+
+En cas d'oubli du mot de passe root, le redémarrage en mode single user (mode de récupération) et l'utilisation de la commande `passwd` permettent de réinitialiser le mot de passe root.
+
+### 3.3 redimentionnement partition
+
+Pour redimensionner la partition racine sans réinstallation, un outil tel que GParted peut être employé. Il est conseillé d'effectuer une sauvegarde des données avant le redimensionnement.
