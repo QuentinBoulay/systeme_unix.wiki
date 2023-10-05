@@ -10,7 +10,7 @@ Nous avons choisi la distribution Debian stable, nommée "bookworm" (version 12)
 
 Pour obtenir l'ISO minimal nécessaire à l'installation, j'ai navigué vers le mirroir Debian à `ftp.lip6.fr/pub/linux/distributions/debian/`. J'ai remplacé les placeholders dans l'URL donnée dans l'énoncé pour atteindre le dossier contenant l'ISO minimal (`mini.iso`), qui est d'environ 62Mo.
 
-`url-mirroir/dists/release/main/installer-arch/current/images/netboot/`
+`(https://ftp.lip6.fr/pub/linux/distributions/debian/dists/bookworm/main/installer-amd64/current/images/netboot/)`
 
 ### 1.3 Lancement machine virtuelle
 La machine virtuelle "LicencePro2023" existait déjà, je l'ai donc lancée et procédé à la configuration de la mini.iso en démarrant cette VM depuis une console de terminal en utilisant la commande `Vbox LicencePro2023`.
