@@ -43,10 +43,10 @@ En se connectant comme root, SSH a été installé avec les commandes `apt searc
 * apt search : trouve et affiche les détails des packages de "ssh".
 * apt install : installation de tous les packages et de la commande "ssh"
 
-Pour changer la configuration : se rendre dans le fichier : /etc/ssh/sshd_config
+Pour changer la configuration : se rendre dans le fichier : "/etc/ssh/sshd_config"
 Et décommenter la ligne "PermitRootLogin", ajouter "yes" et enlever "prohibit-password". Ensuite, sauvegarder le fichier ":wq".
 Après modification du fichier de configuration serveur, il faut lui dire de relire son fichier de configuration : "/etc/init.d/ssh reload"
-Puis se connecter à soi-même : `ssh - A root@127.0.0.1`
+Puis se connecter à soi-même : `ssh -A root@127.0.0.1`
 
 ### 2.2 connection
 
@@ -56,11 +56,9 @@ Connexion de ma machine hôte à ma machine virtuelle :
 
 ### 2.3 Nombre de paquets
 
-Le nombre de paquets installés a été vérifié avec la commande `dpkg -l | wc -l`, confirmant que 320 paquets étaient installés.
+Le nombre de paquets installés a été vérifié avec la commande `dpkg -l | wc -l`
 
-`dpkg -l | wc -l `
-
-=> output : 329
+=> output : 329 paquets
 
 ### 2.4 Space Usage
 
