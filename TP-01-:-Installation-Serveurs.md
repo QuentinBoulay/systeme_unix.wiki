@@ -1,5 +1,14 @@
 # TP 01 : Installation Serveurs
 
+> Mémo ports : 
+
+> * 53 : DNS
+> * 21 : FTP
+> * 22 : SSH
+> * 80 : HTTP
+> * 443 : HTTPS
+> * 8080 : ALTERNATIVE A 80
+
 ## 1. Installation Machine virtuelle
 
 ### 1.1 Debian et supports d’intallation
@@ -49,7 +58,9 @@ Connexion de ma machine hôte à ma machine virtuelle :
 
 Le nombre de paquets installés a été vérifié avec la commande `dpkg -l | wc -l`, confirmant que 320 paquets étaient installés.
 
-- dpkg -l | wc -l => output : 329
+`dpkg -l | wc -l `
+
+=> output : 329
 
 ### 2.4 Space Usage
 
