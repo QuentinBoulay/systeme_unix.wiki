@@ -18,21 +18,38 @@ La machine virtuelle nommée "LicencePro2023" étant déjà créée, elle a ét�
 
 ### 1.4 Installation
 
-Les directives de l'installateur ont été suivies comme mentionné dans l'instruction, avec la sélection des options "Expert Install", la configuration de la langue, de la région, et des locales, et l'établissement des partitions comme indiqué. L'installation du système de base et du kernel a occupé un moment.
+Les directives de l'installateur ont été suivies comme mentionné dans l'instruction, avec la sélection des options "Expert Install", la configuration de la langue, de la région, et des locales, et l'établissement des partitions comme indiqué.
+Mon espace de stockage est divisé en 4 partitions :
+
+- / 10G : nom ’la racine’, ext4, montage /,
+- /tmp 4G : nom ’espace tempo’, ext4, montage /tmp,
+- /var/log 1G : nom ’les logs’, ext4, montage /tmp,
+- swap le reste : nom ”ma swap’, partition d’echange / swap,
 
 ## 2. Post-Installation
 
 ### 2.1 configuration ssh
 
-En se connectant comme root, SSH a été installé avec les commandes `apt search` et `apt install`. La configuration SSH a ensuite été modifiée pour autoriser les accès root distants avec un mot de passe.
+En se connectant comme root, SSH a été installé avec les commandes `apt search` et `apt install`.
+* apt search : trouve et affiche les détails des packages de "ssh".
+* apt install : installation de tous les packages et de la commande "ssh"
+
+Pour changer la configuration : se rendre dans le fichier : /etc/ssh/sshd_config
+Et décommenter la ligne "PermitRootLogin", ajouter "yes" et enlever "prohibit-password". Ensuite, sauvegarder le fichier ":wq".
+Après modification du fichier de configuration serveur, il faut lui dire de relire son fichier de configuration : "/etc/init.d/ssh reload"
+Puis se connecter à soi-même : `ssh - A root@127.0.0.1`
 
 ### 2.2 connection
 
-Une connexion à la machine virtuelle depuis la machine hôte a été établie, facilitant ainsi le copier-coller pour le rapport.
+Connexion de ma machine hôte à ma machine virtuelle :
+* **l'IP publique de ma machine virtuelle : 10.20.0.48**
+* `ssh -A root@10.20.0.48`
 
 ### 2.3 Nombre de paquets
 
 Le nombre de paquets installés a été vérifié avec la commande `dpkg -l | wc -l`, confirmant que 320 paquets étaient installés.
+
+- dpkg -l | wc -l => output : 329
 
 ### 2.4 Space Usage
 
