@@ -60,15 +60,61 @@ Connexion de ma machine hôte à ma machine virtuelle :
 
 Le nombre de paquets installés a été vérifié avec la commande `dpkg -l | wc -l`
 
-=> output : 329 paquets
+=> output : 329 paquets (les 9 paquets concerne ssh)
 
 ### 2.4 Space Usage
 
 La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consommé pour la racine (/).
+Output :
+
+Sys. de fichiers/Taille/Utilisé/Dispo/Uti%/Monté sur
+udev/4,9G/0/4,9/0%/"/dev"
+tmpfs/995M/564K/994M/1%/"/run"
+"/dev/sda1"/9,1G/1,6G/7,1G/19%/"/"                 
 
 ### 2.5  a indiquer dans le rendu et expliquer les commandes et le resultat obtenu
 
-Les commandes fournies ont été exécutées et examinées pour afficher les détails système, tels que le nom de la machine, le domaine, et la localisation des dépôts.
+Pour vérifier la locale actuelle :
+
+`echo $LANG`
+
+=> Output : fr_FR.UTF-8
+
+Connaître le nom de la machine :
+
+`hostname`
+
+=> Output : serveur
+
+Connaître le domaine de ma machine :
+
+`hostname -d`
+
+=> Output : ufr-info-p6.jussieu.fr
+
+Vérification emplacement dépôts. On affiche seulement le contenu qui correspond à la regex suivante : ^#|^$
+cat /etc/apt/sources.list | grep -v -E '^#|^$'
+
+=> Output : deb http://deb.debian.org/debian/ bookworm main
+.............
+
+On affiche le contenu qui après les ":" il y a un tout sauf une "*"
+
+`cat /etc/shadow | grep -vE ’:\*:|:!\*:’`
+
+
+Compte utilisateurs : 
+
+`cat /etc/passwd | grep -vE ’nologin|sync’`
+
+Affichage des tables de partitions des périphériques
+`fdisk -l`
+
+Identique à -l mais avec plus de détails
+`fdisk -x`
+
+Indique l'espace occupé par les systèmes de fichiers (affiche les tailles en puissances de 1024)
+`df -h`
 
 ## 3. aller plus loin
 
