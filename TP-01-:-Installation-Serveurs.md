@@ -8,7 +8,7 @@
 > * 80 : HTTP
 > * 443 : HTTPS
 > * 8080 : ALTERNATIVE A 80
-> Transférer des fichier avec scp (ex : `scp file.txt login@machine:~/`)
+> * Transférer des fichier avec scp (ex : `scp file.txt login@machine:~/`)
 
 ## 1. Installation Machine virtuelle
 
