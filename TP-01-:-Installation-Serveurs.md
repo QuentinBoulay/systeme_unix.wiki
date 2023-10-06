@@ -1,6 +1,6 @@
 # TP 01 : Installation Serveurs
 
-> Mémo ports : 
+> Mémo cours : 
 
 > * 53 : DNS
 > * 21 : FTP
@@ -8,6 +8,7 @@
 > * 80 : HTTP
 > * 443 : HTTPS
 > * 8080 : ALTERNATIVE A 80
+> Transférer des fichier avec scp (ex : `scp file.txt login@machine:~/`)
 
 ## 1. Installation Machine virtuelle
 
@@ -46,6 +47,7 @@ En se connectant comme root, SSH a été installé avec les commandes `apt searc
 Pour changer la configuration : se rendre dans le fichier : "/etc/ssh/sshd_config"
 Et décommenter la ligne "PermitRootLogin", ajouter "yes" et enlever "prohibit-password". Ensuite, sauvegarder le fichier ":wq".
 Après modification du fichier de configuration serveur, il faut lui dire de relire son fichier de configuration : "/etc/init.d/ssh reload"
+Pour connaître l'IP privée et publique de ma machine : `ip a`
 Puis se connecter à soi-même : `ssh -A root@127.0.0.1`
 
 ### 2.2 connection
