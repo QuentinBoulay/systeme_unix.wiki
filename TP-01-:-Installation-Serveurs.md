@@ -74,46 +74,50 @@ tmpfs/995M/564K/994M/1%/"/run"
 
 ### 2.5  a indiquer dans le rendu et expliquer les commandes et le resultat obtenu
 
-Pour vérifier la locale actuelle :
+**Pour vérifier la locale actuelle :**
 
 `echo $LANG`
 
 => Output : fr_FR.UTF-8
 
-Connaître le nom de la machine :
+**Connaître le nom de la machine :**
 
 `hostname`
 
 => Output : serveur
 
-Connaître le domaine de ma machine :
+**Connaître le domaine de ma machine :**
 
 `hostname -d`
 
 => Output : ufr-info-p6.jussieu.fr
 
-Vérification emplacement dépôts. On affiche seulement le contenu qui correspond à la regex suivante : ^#|^$
-cat /etc/apt/sources.list | grep -v -E '^#|^$'
+**Vérification emplacement dépôts. On affiche seulement le contenu qui correspond à la regex suivante : ^#|^$**
+
+`cat /etc/apt/sources.list | grep -v -E '^#|^$'`
 
 => Output : deb http://deb.debian.org/debian/ bookworm main
 .............
 
-On affiche le contenu qui après les ":" il y a un tout sauf une "*"
+**On affiche le contenu qui après les ":" il y a un tout sauf une "*"**
 
 `cat /etc/shadow | grep -vE ’:\*:|:!\*:’`
 
 
-Compte utilisateurs : 
+**Compte utilisateurs : **
 
 `cat /etc/passwd | grep -vE ’nologin|sync’`
 
-Affichage des tables de partitions des périphériques
+**Affichage des tables de partitions des périphériques**
+
 `fdisk -l`
 
-Identique à -l mais avec plus de détails
+**Identique à -l mais avec plus de détails**
+
 `fdisk -x`
 
-Indique l'espace occupé par les systèmes de fichiers (affiche les tailles en puissances de 1024)
+**Indique l'espace occupé par les systèmes de fichiers (affiche les tailles en puissances de 1024)**
+
 `df -h`
 
 ## 3. aller plus loin
