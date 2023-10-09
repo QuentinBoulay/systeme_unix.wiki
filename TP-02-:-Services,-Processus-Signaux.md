@@ -23,26 +23,26 @@ Pour générer une clé SSH sur ma machine locale, je peux utiliser la commande 
 
 => Output :
 
-`Generating public/private rsa key pair.`
-`Enter file in which to save the key (/users/Etu4/1011394/.ssh/id_rsa): ssh_key.txt`
-`Enter passphrase (empty for no passphrase): `
-`Enter same passphrase again: `
-`Your identification has been saved in ssh_key.txt`
-`Your public key has been saved in ssh_key.txt.pub`
-`The key fingerprint is:`
-`SHA256:O1jvYaET8s5ciE/l/7ZohPmXZOYBtXnNVbfC8GjhlKY 1011394@ppti-24-308-24`
-`The key's randomart image is:`
-`+---[RSA 3072]----+`
-`|           +.   +|`
-`|          oo* . +|`
-`|          o+ = =o|`
-`|         E. . + +|`
-`|      . S oo . . |`
-`|       * Oo.. =  |`
-`|      o O *o = o |`
-`|       * * oo.=  |`
-`|        = ..o+o. |`
-`+----[SHA256]-----+`
+`Generating public/private rsa key pair.
+Enter file in which to save the key (/users/Etu4/1011394/.ssh/id_rsa): ssh_key.txt
+Enter passphrase (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in ssh_key.txt
+Your public key has been saved in ssh_key.txt.pub
+The key fingerprint is:
+SHA256:O1jvYaET8s5ciE/l/7ZohPmXZOYBtXnNVbfC8GjhlKY 1011394@ppti-24-308-24
+The key's randomart image is:
++---[RSA 3072]----+
+|           +.   +|
+|          oo* . +|
+|          o+ = =o|
+|         E. . + +|
+|      . S oo . . |
+|       * Oo.. =  |
+|      o O *o = o |
+|       * * oo.=  |
+|        = ..o+o. |
++----[SHA256]-----+`
 
 Les fichiers sont dans le répertoire `"/~"`
 
