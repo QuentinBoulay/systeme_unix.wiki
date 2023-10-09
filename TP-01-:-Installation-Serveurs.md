@@ -133,7 +133,7 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 ***
 
 
-**On affiche le mot de passe hashé de tous les utilisateurs. On affiche le contenu qui après les ":" il y a un tout sauf une "*"**
+**On affiche le mot de passe hashé de tous les utilisateurs"**
 
 `cat /etc/shadow | grep -vE ’:\*:|:!\*:’`
 
