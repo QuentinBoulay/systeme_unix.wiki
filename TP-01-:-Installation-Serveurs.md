@@ -48,6 +48,18 @@ En se connectant comme root, SSH a été installé avec les commandes `apt searc
 * apt search : trouve et affiche les détails des packages de "ssh".
 * apt install : installation de tous les packages et de la commande "ssh"
 
+Savoir si ssh a bien été installé :
+
+`dpkg -l ssh`
+
+Pour voir si ssh fonctionne :
+
+`systemctl status ssh`
+
+On peut également vérifier la liste des processus en cours qui tournent sur ma machine et ensuite on tri sur le résultat :
+
+`ps -aux | grep ssh`
+
 Pour changer la configuration : se rendre dans le fichier : "/etc/ssh/sshd_config"
 Et décommenter la ligne "PermitRootLogin", ajouter "yes" et enlever "prohibit-password". Ensuite, sauvegarder le fichier ":wq".
 Après modification du fichier de configuration serveur, il faut lui dire de relire son fichier de configuration : "/etc/init.d/ssh reload"
