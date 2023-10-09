@@ -10,6 +10,10 @@
 > * 8080 : ALTERNATIVE A 80
 > * Transférer des fichier avec scp (ex : `scp file.txt login@machine:~/`)
 
+> SOURCES :
+
+> * Chapitre 1. L'accès à distance par SSH, [Developpez.com](https://linux.developpez.com/formation_debian/ssh.html)
+
 ## 1. Installation Machine virtuelle
 
 ### 1.1 Debian et supports d’intallation
