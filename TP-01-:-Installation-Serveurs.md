@@ -125,6 +125,9 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 
 => Output : 
 
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/97a664a3-8255-4d52-8cd3-a75925b58872)
+
+
 **Identique à -l mais avec plus de détails**
 
 `fdisk -x`
