@@ -37,6 +37,23 @@ Il est recommandé de ne pas rentrer de passphrase afin que le générateur de c
 
 ### 2.1 Exercice : Etude des processus UNIX
 
+`TIME` : fait référence au temps CPU cumulé, utilisateur plus système. Le format d'affichage est normalement "MMM:SS", mais peut être déplacé vers la droite si des processus ont cumulés plus de 999 minutes de temps CPU.
+
+Pour voir tous les processus : `ps -e`
+
+* Le premier processus lancé après le démarrage du système est `systemd` car il dispose d'un PID égal à 1.
+
+Pour voir les processus en fonction de la consommation du processeur :
+
+* Le processus qui utilise le plus la mémoire du processeur : `systemd`
+
+Connaître l'heure à laquelle ma machine a démarrée : 
+
+`ps -eo pid,cmd,bsdstart `
+
+=> Output : 13:44
+
+
 ## 3 Exercice 2 : Arrêt d’un processus
 
 ## 4 Exercice 3 : les tubes
