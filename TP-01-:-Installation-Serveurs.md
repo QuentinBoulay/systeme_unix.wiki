@@ -65,12 +65,11 @@ Le nombre de paquets installés a été vérifié avec la commande `dpkg -l | wc
 ### 2.4 Space Usage
 
 La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consommé pour la racine (/).
-Output :
+=> Output :
 
-Sys. de fichiers/Taille/Utilisé/Dispo/Uti%/Monté sur
-udev/4,9G/0/4,9/0%/"/dev"
-tmpfs/995M/564K/994M/1%/"/run"
-"/dev/sda1"/9,1G/1,6G/7,1G/19%/"/"                 
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/26d0a100-144c-407a-9090-bc6b6168f0d3)
+
+            
 
 ### 2.5  a indiquer dans le rendu et expliquer les commandes et le resultat obtenu
 
@@ -96,25 +95,44 @@ tmpfs/995M/564K/994M/1%/"/run"
 
 `cat /etc/apt/sources.list | grep -v -E '^#|^$'`
 
-=> Output : deb http://deb.debian.org/debian/ bookworm main
-.............
+=> Output : 
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/09b5ff2c-ab22-42c7-994f-d2e776b60ba4)
+
 
 **On affiche le contenu qui après les ":" il y a un tout sauf une "*"**
 
 `cat /etc/shadow | grep -vE ’:\*:|:!\*:’`
+
+=> Output :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/b3cda4ee-e0f9-4991-8217-e9d6fedc406e)
+
 
 
 **Compte utilisateurs : **
 
 `cat /etc/passwd | grep -vE ’nologin|sync’`
 
+=> Output : 
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/b71844e9-8894-402b-949d-f8e454f83843)
+
+
 **Affichage des tables de partitions des périphériques**
 
 `fdisk -l`
 
+=> Output : 
+
 **Identique à -l mais avec plus de détails**
 
 `fdisk -x`
+
+=> Output : 
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/e9300c86-8ec9-4e59-8325-ae789c095554)
+
 
 **Indique l'espace occupé par les systèmes de fichiers (affiche les tailles en puissances de 1024)**
 
