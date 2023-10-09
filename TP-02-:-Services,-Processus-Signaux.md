@@ -10,10 +10,10 @@
 
 Pour me connecter en tant que root à ma machine virtuelle depuis ma machine hôte, j'ai dû depuis ma VM modifier le fichier de configuration sshd_config et décommenter la ligne "PermitRootLogin" en changeant sa propriété qui était par défaut sur "prohibit-password" par "yes". Il existe différentes possibilités :
 
-* "yes",
-* "prohibit-password" : possibilité de se connecter sans mot de passe (inconvénient d'un point de vu sécurité, mais connexion rapide),
-* "forced-command-only" : connexion à partir d'une clé publique d'authentification (permet de taper une première fois le mot de passe, ensuite la clé privée de la machine hôte est enregistrée et l'utilisateur n'aura pas à retaper le mot de passe pour les prochaines connexions),
-* "no"
+* `yes`,
+* `prohibit-password` : possibilité de se connecter sans mot de passe (inconvénient d'un point de vu sécurité, mais connexion rapide),
+* `forced-command-only` : connexion à partir d'une clé publique d'authentification (permet de taper une première fois le mot de passe, ensuite la clé privée de la machine hôte est enregistrée et l'utilisateur n'aura pas à retaper le mot de passe pour les prochaines connexions),
+* `no`
   
 ### 1.2 Exercice : Authentification par clef / Génération de clefs
 
