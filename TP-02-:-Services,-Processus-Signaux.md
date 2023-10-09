@@ -2,7 +2,7 @@
 
 > SOURCES :
 
-> * Comment Générer une Clé SSH Facilement (2023), https://www.hostinger.fr/tutoriels/generer-cle-ssh
+> * Comment Générer une Clé SSH Facilement (2023), [Hostinger](https://linux.developpez.com/formation_debian/ssh.html)
 
 ## 1 Secure Shell : SSH
 
