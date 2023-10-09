@@ -21,12 +21,34 @@ Pour générer une clé SSH sur ma machine locale, je peux utiliser la commande 
 
 `ssh-keygen -t rsa`
 
-Quelques options sont proposées :
+=> Output :
 
-Output : `Enter file in which to save the key (/home/james/.ssh/id_rsa):`
+`Generating public/private rsa key pair.`
+`Enter file in which to save the key (/users/Etu4/1011394/.ssh/id_rsa): ssh_key.txt`
+`Enter passphrase (empty for no passphrase): `
+`Enter same passphrase again: `
+`Your identification has been saved in ssh_key.txt`
+`Your public key has been saved in ssh_key.txt.pub`
+`The key fingerprint is:`
+`SHA256:O1jvYaET8s5ciE/l/7ZohPmXZOYBtXnNVbfC8GjhlKY 1011394@ppti-24-308-24`
+`The key's randomart image is:`
+`+---[RSA 3072]----+`
+`|           +.   +|`
+`|          oo* . +|`
+`|          o+ = =o|`
+`|         E. . + +|`
+`|      . S oo . . |`
+`|       * Oo.. =  |`
+`|      o O *o = o |`
+`|       * * oo.=  |`
+`|        = ..o+o. |`
+`+----[SHA256]-----+`
 
-Il est recommandé de ne pas rentrer de passphrase afin que le générateur de clé puisse créer la clé à l'emplacement par défaut.
-  
+Les fichiers sont dans le répertoire `"/~"`
+
+Il est tout de même recommandé d'utiliser une passphrase afin de bénéficier de plus de sécurité. Il faudra donc la rentrer à chaque connexion.
+
+
 ### 1.3 Exercice : Authentification par clef / Connection serveur
   
 ### 1.4 Exercice : Authentification par clef : depuis la machine hôte
