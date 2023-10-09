@@ -65,6 +65,7 @@ Le nombre de paquets installés a été vérifié avec la commande `dpkg -l | wc
 ### 2.4 Space Usage
 
 La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consommé pour la racine (/).
+
 => Output :
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/26d0a100-144c-407a-9090-bc6b6168f0d3)
@@ -113,7 +114,6 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 
 
 ***
-
 
 
 **On affiche le contenu qui après les ":" il y a un tout sauf une "*"**
