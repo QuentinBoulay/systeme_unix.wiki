@@ -197,6 +197,6 @@ En cas d'oubli du mot de passe root, le redémarrage en mode single user (mode d
 
 ### 3.3 redimentionnement partition
 
-Pour redimensionner la partition racine sans réinstallation, un outil tel que GParted peut être employé. Il est conseillé d'effectuer une sauvegarde des données avant le redimensionnement.
+Pour redimensionner la partition racine sans réinstallation, un outil tel que GParted peut être employé. Il est conseillé d'effectuer une sauvegarde des données avant le redimensionnement. (fdisk)
 
 
