@@ -50,6 +50,21 @@ Il est tout de même recommandé d'utiliser une passphrase afin de bénéficier 
 
 
 ### 1.3 Exercice : Authentification par clef / Connection serveur
+
+Après avoir créé un fichier authorized_keys dans /.ssh :
+
+`touch authorized_keys`
+
+Je renseigne ma clé publique présente dans mon ssh_key.txt.pub
+
+Pour restreindre les droits de lecture/écriture/exécution au propriétaire du fichier, nous utilisons :
+
+`chmod 700 authorized_keys`
+
+> Propriétaire : 7 / Groupe : 0 / Autres : 0
+
+
+
   
 ### 1.4 Exercice : Authentification par clef : depuis la machine hôte
   
