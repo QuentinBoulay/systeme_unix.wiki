@@ -9,6 +9,7 @@
 > * 443 : HTTPS
 > * 8080 : ALTERNATIVE A 80
 > * Transférer des fichier avec scp (ex : `scp file.txt login@machine:~/`)
+> * Pour se déconnecter du ssh : logout ou CTRL+D
 
 > SOURCES :
 
@@ -132,7 +133,7 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 ***
 
 
-**On affiche le contenu qui après les ":" il y a un tout sauf une "*"**
+**On affiche le mot de passe hashé de tous les utilisateurs. On affiche le contenu qui après les ":" il y a un tout sauf une "*"**
 
 `cat /etc/shadow | grep -vE ’:\*:|:!\*:’`
 
@@ -197,3 +198,5 @@ En cas d'oubli du mot de passe root, le redémarrage en mode single user (mode d
 ### 3.3 redimentionnement partition
 
 Pour redimensionner la partition racine sans réinstallation, un outil tel que GParted peut être employé. Il est conseillé d'effectuer une sauvegarde des données avant le redimensionnement.
+
+
