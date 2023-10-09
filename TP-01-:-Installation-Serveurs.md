@@ -79,17 +79,29 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 
 => Output : fr_FR.UTF-8
 
+
+***
+
+
 **Connaître le nom de la machine :**
 
 `hostname`
 
 => Output : serveur
 
+
+***
+
+
 **Connaître le domaine de ma machine :**
 
 `hostname -d`
 
 => Output : ufr-info-p6.jussieu.fr
+
+
+***
+
 
 **Vérification emplacement dépôts. On affiche seulement le contenu qui correspond à la regex suivante : ^#|^$**
 
@@ -98,6 +110,10 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 => Output : 
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/09b5ff2c-ab22-42c7-994f-d2e776b60ba4)
+
+
+***
+
 
 
 **On affiche le contenu qui après les ":" il y a un tout sauf une "*"**
@@ -109,6 +125,8 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/b3cda4ee-e0f9-4991-8217-e9d6fedc406e)
 
 
+***
+
 
 **Compte utilisateurs : **
 
@@ -117,6 +135,9 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 => Output : 
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/b71844e9-8894-402b-949d-f8e454f83843)
+
+
+***
 
 
 **Affichage des tables de partitions des périphériques**
@@ -128,6 +149,9 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/97a664a3-8255-4d52-8cd3-a75925b58872)
 
 
+***
+
+
 **Identique à -l mais avec plus de détails**
 
 `fdisk -x`
@@ -135,6 +159,9 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 => Output : 
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/e9300c86-8ec9-4e59-8325-ae789c095554)
+
+
+***
 
 
 **Indique l'espace occupé par les systèmes de fichiers (affiche les tailles en puissances de 1024)**
