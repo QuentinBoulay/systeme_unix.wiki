@@ -195,6 +195,14 @@ Preseed est un dispositif permettant de fournir des réponses automatiques aux i
 
 En cas d'oubli du mot de passe root, le redémarrage en mode single user (mode de récupération) et l'utilisation de la commande `passwd` permettent de réinitialiser le mot de passe root.
 
+1. Redémarrer sa machine
+2. Dans le GRUB, sélectionner son OS et appuyer sur 'e'
+3. Chercher la ligne qui commence par 'linux' ou 'linux16' et à la fin, ajouter : 'rw init=/bin/bash'. Ensuite, appuyer sur 'Ctrl + X'.
+4. Une fois connecté, il faut monter le système de fichiers en lecture/écriture : 'mount -o remount,rw /'
+5. Utiliser la commande 'passwd' pour changer le mot de passe root
+6. Monter le système de fichier en lecture seule seulement
+7. Redémarrer sa machine 
+
 ### 3.3 redimentionnement partition
 
 Pour redimensionner la partition racine sans réinstallation, un outil tel que GParted peut être employé. Il est conseillé d'effectuer une sauvegarde des données avant le redimensionnement. (fdisk)
