@@ -191,6 +191,11 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 
 Preseed est un dispositif permettant de fournir des réponses automatiques aux interrogations posées durant l'installation, facilitant ainsi l'automatisation de l'installation de Debian.
 
+> SOURCES : 
+
+> * [Wiki Debian](https://wiki.debian.org/DebianInstaller/Preseed#:~:text=Preseeding%20provides%20a%20way%20to,not%20available%20during%20normal%20installations)
+
+
 ### 3.2 rescue mode
 
 En cas d'oubli du mot de passe root, le redémarrage en mode single user (mode de récupération) et l'utilisation de la commande ``passwd`` permettent de réinitialiser le mot de passe root.
@@ -201,7 +206,11 @@ En cas d'oubli du mot de passe root, le redémarrage en mode single user (mode d
 4. Une fois connecté, il faut monter le système de fichiers en lecture/écriture : `mount -o remount,rw /`
 5. Utiliser la commande `passwd` pour changer le mot de passe root
 6. Monter le système de fichier en lecture seule seulement
-7. Redémarrer sa machine 
+7. Redémarrer sa machine
+
+> SOURCES :
+
+> * [Reset Forgotten root password](https://www.tecmint.com/reset-forgotten-root-password-in-debian/)
 
 ### 3.3 redimentionnement partition
 
@@ -226,5 +235,9 @@ En cas d'oubli du mot de passe root, le redémarrage en mode single user (mode d
 5. Redimensionnement du Système de Fichiers :
 
     * Utilisez resize2fs ou un autre outil pour redimensionner le système de fichiers selon la nouvelle taille de la partition.
+
+> SOURCES :
+
+> * [Redimensionnement de partition "/"](https://linuxconfig.org/how-to-resize-ext4-root-partition-live-without-umount)
 
 
