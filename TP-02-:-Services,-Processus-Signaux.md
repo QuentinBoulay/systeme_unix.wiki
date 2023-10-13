@@ -83,7 +83,7 @@ Cette procédure permet d'éviter les attaques de type brute-force ssh. C'est-à
 Les autres techniques permettant à l'administrateur du serveur de se protéger de ce type d'attaque sont :
 
 * changement de port dans le fichier sshd_config (car certains robots tentent de se connecter que sur le port par défaut). Mais les attaquants peuvent tester tous les ports accessibles afin de détecter sur quel port le service SSH est accessible.
-* limiter le nombre de tentatives d'authentification par connexion en changeant le paramètre `NumberOfPasswordPrompts` (dans le sshd_config)
+* limiter le nombre de tentatives d'authentification par connexion en changeant le paramètre `NumberOfPasswordPrompts` (dans le sshd_config). La connexion sera fermée automatiquement après un certain nombre d'échecs définis. 
 * configuration du pare-feu afin de limiter l'accès à certaines adresses avec le principe de liste blanche et liste noire.
     * une liste noire de machine ou de réseaux empêche l'accès au service et permet de réduire le nombre d'attaques provenant de réseaux connus (il faut connaître l'adresse des machines à bloquer en amont)
     * une liste blanche comprend les adresses des machines et réseaux autorisés à accéder au service (l'accès est inderdit aux autres). C'est une solution très efficace mais qui n'est pas applicable dans toutes les situations
@@ -97,21 +97,53 @@ Les autres techniques permettant à l'administrateur du serveur de se protéger 
 
 ### 2.1 Exercice : Etude des processus UNIX
 
-`TIME` : fait référence au temps CPU cumulé, utilisateur plus système. Le format d'affichage est normalement "MMM:SS", mais peut être déplacé vers la droite si des processus ont cumulés plus de 999 minutes de temps CPU.
+1. `TIME` : fait référence au temps CPU cumulé, utilisateur plus système. Le format d'affichage est normalement "MMM:SS", mais peut être déplacé vers la droite si des processus ont cumulés plus de 999 minutes de temps CPU.
 
 Pour voir tous les processus : `ps -e`
 
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/12c68d0c-bf01-4039-99bc-487c211c9efc)
+
+
 * Le premier processus lancé après le démarrage du système est `systemd` car il dispose d'un PID égal à 1.
 
-Pour voir les processus en fonction de la consommation du processeur :
+* Le processus qui utilise le plus la mémoire du processeur actuellement est `top`, en faisant :
 
-* Le processus qui utilise le plus la mémoire du processeur : `systemd`
+`top`
 
-Connaître l'heure à laquelle ma machine a démarrée : 
+=> Output :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/09c2c848-7a23-4bcd-b9d8-e1cd911f4172)
+
+
+* Connaître l'heure à laquelle ma machine a démarrée : 
 
 `ps -eo pid,cmd,bsdstart `
 
-=> Output : 13:44
+=> Output : 13:33
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/cae3b0f6-4b89-40c8-bf36-227d998ce9cb)
+
+Après quelques recherches sur internet, j'ai vu qu'il existait une autre commande pour connaître l'heure de démarrage de notre serveur :
+
+`uptime`
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/4f1d2c82-0ae4-45fa-b286-ff7ef85e1730)
+
+
+* Pour connaître le nombre approximatif de processus créés depuis le démarrage de ma machine j'ai utilisé la commande suivante :
+
+`ps -e --no-headers | wc -l`
+
+=> Output :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/d887d768-af77-414b-b05f-cb9c3178c137)
+
+2. Pour voir le processus père d'un processus, nous utilisons les arguments de la commande ps (permet d'indiquer des colonnes de sorties individuelles) :
+
+`ps -eo user,pid,ppid,%cpu,%mem,stat,cmd`
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/7a5d0e57-8894-4b12-81c2-564f8166b9cf)
+
 
 
 ## 3 Exercice 2 : Arrêt d’un processus
