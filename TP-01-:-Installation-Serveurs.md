@@ -149,6 +149,8 @@ La commande `df -h` a révélé qu'un peu moins de 1 Go d'espace était consomm�
 
 `cat /etc/passwd | grep -vE ’nologin|sync’`
 
+> login:mdp:uid:gid:desc:là_où_il_va_stocker_ses_donnees:son_shell
+
 => Output : 
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/b71844e9-8894-402b-949d-f8e454f83843)
