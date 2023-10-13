@@ -55,7 +55,7 @@ Après avoir créé un fichier authorized_keys dans /.ssh :
 
 `touch authorized_keys`
 
-Je renseigne ma clé publique présente dans mon ssh_key.txt.pub
+Je renseigne ma clé publique présente dans mon ssh_key.pub
 
 Pour restreindre les droits de lecture/écriture/exécution au propriétaire du fichier, nous utilisons :
 
@@ -68,8 +68,22 @@ Pour restreindre les droits de lecture/écriture/exécution au propriétaire du 
 
   
 ### 1.4 Exercice : Authentification par clef : depuis la machine hôte
+
+Pour me connecter depuis ma machine hôte en envoyant ma clé privée : 
+
+`ssh -i ssh_key root@10.20.0.48`
   
 ### 1.5 Exercice : Sécurisez
+
+Pour sécuriser l'accès à ma machine via ssh pour root par clé seulement, j'ai remplacé l'option "PermitRootLogin yes" par "PermitRootLogin prohibit-password" pour ne plus avoir à rentrer le mot de passe lors d'une connexion.
+
+Ensuite, j'arrive bien à me connecter avec la clé privée, sans rentrer de mot de passe :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/3f08fb71-8b0a-480f-9ac3-ae88a73ca4c8)
+
+Cette procédure permet d'éviter les attaques de type brute-force ssh. C'est-à-dire les tentatives de connexions SSH effectuant une succession d'essais pour découvrir un couple utilisateur/mot de passe valide afin de prendre le contrôle de la machine.
+
+
 
 ## 2 Processus
 
