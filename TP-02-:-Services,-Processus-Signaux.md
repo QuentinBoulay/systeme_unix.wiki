@@ -221,8 +221,34 @@ Utilisation de ps et kill :
 cat permet de concaténer des fichiers et les afficher sur la sortie standard
 tee permet de lire depuis l'entrée standard et écrire sur la sortie standard et dans les fichiers
 
-* ls | cat : Sur l'entrée standard on liste les fichiers courant et on les affiche avec cat
-* ls -l | cat > liste : On affiche la liste des fichiers/répertoires, on concatène le résultat et on écrit le résultat dans le fichier "liste"
+* $ ls | cat :
+
+* ls : Cette commande liste le contenu du répertoire courant.
+* | (pipe) : Ceci prend la sortie de la commande ls et la passe comme entrée à la commande suivante, cat.
+* cat : Cette commande affiche le contenu qu'elle reçoit en entrée. Donc ici, elle affiche la sortie de ls.
+
+
+* $ ls -l | cat > liste :
+
+* ls -l : Cette commande liste le contenu du répertoire courant en format long, qui inclut des détails comme les permissions, le nombre de liens, le propriétaire, le groupe, la taille, et l'heure de la dernière modification.
+* | (pipe) : Ceci passe la sortie de ls -l à cat.
+* cat : Cette commande affiche le contenu qu'elle reçoit en entrée.
+* > : Ceci redirige la sortie de cat vers un fichier appelé liste, créant le fichier s'il n'existe pas ou l'écrasant s'il existe.
+
+
+* $ ls -l | tee liste :
+
+* ls -l : Comme avant, cette commande liste le contenu du répertoire courant en format long.
+* | (pipe) : Ceci passe la sortie de ls -l à tee.
+* tee : Cette commande est utile pour afficher la sortie à la fois à l'écran et dans un fichier. Ici, elle écrit la sortie de ls -l dans un fichier appelé liste tout en affichant également la sortie à l'écran.
+
+* $ ls -l | tee liste | wc -l :
+
+* ls -l : Comme avant, cette commande liste le contenu du répertoire courant en format long.
+* | (pipe) : Ceci passe la sortie de ls -l à tee.
+* tee : Comme avant, tee écrit la sortie de ls -l dans un fichier appelé liste tout en affichant également la sortie à l'écran.
+* | (pipe) : Ceci passe la sortie de tee à wc.
+* wc -l : La commande wc avec l'option -l compte le nombre de lignes dans son entrée. Donc ici, elle compte le nombre de lignes dans la sortie de tee, qui est également le nombre de lignes dans la sortie de ls -l.
 
 
 ## 5 Journal système rsyslog
