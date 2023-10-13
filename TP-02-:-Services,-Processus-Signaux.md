@@ -82,9 +82,16 @@ Cette procédure permet d'éviter les attaques de type brute-force ssh. C'est-à
 
 Les autres techniques permettant à l'administrateur du serveur de se protéger de ce type d'attaque sont :
 
-* changement de port dans le fichier sshd_config (car certains robots tentent de se connecter que sur le port par défaut)
+* changement de port dans le fichier sshd_config (car certains robots tentent de se connecter que sur le port par défaut). Mais les attaquants peuvent tester tous les ports accessibles afin de détecter sur quel port le service SSH est accessible.
 * limiter le nombre de tentatives d'authentification par connexion en changeant le paramètre `NumberOfPasswordPrompts` (dans le sshd_config)
-* configuration du pare-feu afin de limiter l'accès à certaines adresses avec le principe de liste blanche et liste noire. 
+* configuration du pare-feu afin de limiter l'accès à certaines adresses avec le principe de liste blanche et liste noire.
+    * une liste noire de machine ou de réseaux empêche l'accès au service et permet de réduire le nombre d'attaques provenant de réseaux connus (il faut connaître l'adresse des machines à bloquer en amont)
+    * une liste blanche comprend les adresses des machines et réseaux autorisés à accéder au service (l'accès est inderdit aux autres). C'est une solution très efficace mais qui n'est pas applicable dans toutes les situations
+
+> SOURCES :
+
+> * [Limiter les attaques par brute-force sur le service SSH](https://blog.garamotte.net/posts/2018/01/07/fr-limit-brute-force-attacks-on-the-ssh-service.html)
+
 
 ## 2 Processus
 
