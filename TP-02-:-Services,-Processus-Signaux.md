@@ -252,3 +252,29 @@ tee permet de lire depuis l'entrée standard et écrire sur la sortie standard e
 
 
 ## 5 Journal système rsyslog
+
+* Le service rsyslog n'était pas installé sur ma machine, j'ai dû l'installer. Une fois installé, j'ai pu aller vérifier son PID qui était le '3121' :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/d9c7da78-75e2-4dfb-9230-22069fc2f4c6)
+
+Rsyslog écrit ses messages issus des services standards dans les fichiers auth, cronn, kern, mail, user et syslog :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/12532073-7c0e-4e0e-afa3-4e5b922c6b45)
+
+Voici le contenu de ces fichiers :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/7951f40c-246c-4af2-a1a4-eeace7c4721f)
+
+Et pour le kern.log :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/773d2e55-4a7f-45eb-b748-6b6c5a7320cd)
+
+* Le service cron est un démon qui permet de lancer des commandes différées
+
+
+
+
+
+
+
+
