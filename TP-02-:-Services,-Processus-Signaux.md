@@ -203,25 +203,26 @@ apt install htop
 
 L'avantage de htop est qu'il fournit une interface plus pratique et lisible, notamment avec l'utilisation de la souris.
 
-![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/efddb7f8-234f-45b5-a06c-4e647a8da489)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## 3 Exercice 2 : Arrêt d’un processus
 
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/efddb7f8-234f-45b5-a06c-4e647a8da489)
+
+https://www.malekal.com/commande-jobs-fg-et-bg-sur-linux-utilisations-et-exemples/
+
+Utilisation de ps et kill :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/847940a5-7335-4a82-95d4-a8a15e6b2888)
+
+* Expliquer les deux scripts `.sh`
+
 ## 4 Exercice 3 : les tubes
+
+cat permet de concaténer des fichiers et les afficher sur la sortie standard
+tee permet de lire depuis l'entrée standard et écrire sur la sortie standard et dans les fichiers
+
+* ls | cat : Sur l'entrée standard on liste les fichiers courant et on les affiche avec cat
+* ls -l | cat > liste : On affiche la liste des fichiers/répertoires, on concatène le résultat et on écrit le résultat dans le fichier "liste"
+
 
 ## 5 Journal système rsyslog
