@@ -63,9 +63,6 @@ Pour restreindre les droits de lecture/écriture/exécution au propriétaire du 
 
 > Propriétaire : 7 / Groupe : 0 / Autres : 0
 
-
-
-
   
 ### 1.4 Exercice : Authentification par clef : depuis la machine hôte
 
@@ -81,9 +78,13 @@ Ensuite, j'arrive bien à me connecter avec la clé privée, sans rentrer de mot
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/3f08fb71-8b0a-480f-9ac3-ae88a73ca4c8)
 
-Cette procédure permet d'éviter les attaques de type brute-force ssh. C'est-à-dire les tentatives de connexions SSH effectuant une succession d'essais pour découvrir un couple utilisateur/mot de passe valide afin de prendre le contrôle de la machine.
+Cette procédure permet d'éviter les attaques de type brute-force ssh. C'est-à-dire :  les tentatives de connexions SSH effectuant une succession d'essais pour découvrir un couple utilisateur/mot de passe valide afin de prendre le contrôle de la machine.
 
+Les autres techniques permettant à l'administrateur du serveur de se protéger de ce type d'attaque sont :
 
+* changement de port dans le fichier sshd_config (car certains robots tentent de se connecter que sur le port par défaut)
+* limiter le nombre de tentatives d'authentification par connexion en changeant le paramètre `NumberOfPasswordPrompts` (dans le sshd_config)
+* configuration du pare-feu afin de limiter l'accès à certaines adresses avec le principe de liste blanche et liste noire. 
 
 ## 2 Processus
 
