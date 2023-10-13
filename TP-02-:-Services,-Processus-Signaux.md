@@ -144,6 +144,47 @@ Après quelques recherches sur internet, j'ai vu qu'il existait une autre comman
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/7a5d0e57-8894-4b12-81c2-564f8166b9cf)
 
+Pour voir la liste ordonnée de tous les processus ancêtres de la commande ps en cours d'exécution, j'ai utilisé la commande :
+
+`ps -eo pid,ppid,cmd --sort ppid`
+
+=> Output :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/ebf03fdb-d5bc-47a4-b1b3-3675a4c413fe)
+
+3. Connaître le package de la commande pstree :
+`apt search pstree`
+
+=> Output :
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/9539976f-e885-446f-a1b3-76865d06efb7)
+
+Puis, installer psmisc pour utiliser la commande pstree :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/ffeeb2d4-87c7-4493-b77e-b4b889a0d506)
+
+Pour afficher un arbre des processus :
+
+`pstree`
+
+=> Output :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/3e42e01d-ad19-43d2-9d1e-ac8c0f4ebcda)
+
+4. Afficher les informations des processus mais en raffraichissant périodiquement l'affichage :
+
+`top`
+
+=> Output :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/75e51946-6dba-45cd-829d-4483ff087f05)
+
+
+
+
+
+
+
+
 
 
 ## 3 Exercice 2 : Arrêt d’un processus
