@@ -178,6 +178,39 @@ Pour afficher un arbre des processus :
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/75e51946-6dba-45cd-829d-4483ff087f05)
 
+* Pour afficher un résumer à l'aide de top, il faut utiliser la touche "h" lorsque la commande est lancée.
+
+=> Output :
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/6e318766-ce64-44b6-b21a-64aa904daa71)
+
+Pour changer la couleur du rendu top : 'z'
+Ensuite, il faut que je navigue dans les colonnes, jusqu'à la colonne RES (je peux identifier la colonne courante grace à 'x'). Voici la liste des processus triée par occupation mémoire :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/7454286b-7db2-4f4a-9803-26205ec29572)
+
+* Pour changer de colonne de tri, j'utilise les chevrons "<" et ">"
+
+* Le processus le plus gourmand est 'top'. C'est le premier processus de la colonne %CPU. Il correspond à la commande qui est actuellement lancée.
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/26af4361-5bed-47c9-bfa6-d9468200dfa9)
+
+* J'ai installé htop avec apt install :
+apt install htop
+
+* Lancement de la commande htop :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/d39fc66b-1ace-46e8-9bf1-2be36d72879b)
+
+L'avantage de htop est qu'il fournit une interface plus pratique et lisible, notamment avec l'utilisation de la souris.
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/efddb7f8-234f-45b5-a06c-4e647a8da489)
+
+
+
+
+
+
+
 
 
 
