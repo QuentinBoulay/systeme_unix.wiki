@@ -214,7 +214,24 @@ Utilisation de ps et kill :
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/847940a5-7335-4a82-95d4-a8a15e6b2888)
 
-* Expliquer les deux scripts `.sh`
+* Expliquer les deux scripts `.sh` :
+
+* Script date.sh :
+
+Il est conçu pour afficher l'heure actuelle toutes les secondes.
+La commande sleep 1 fait en sorte que le script se pause pour une seconde avant de répéter la boucle.
+echo -n ’date ’ va imprimer le mot "date" suivi d'un espace, sans passer à la ligne grâce à l'option -n.
+date +%T va imprimer l'heure actuelle au format HH:MM:SS.
+La combinaison de ces commandes fera en sorte que le script imprime "date" suivi de l'heure actuelle chaque seconde, sans passer à une nouvelle ligne.
+
+
+* Script date-toto.sh :
+
+Il est conçu pour afficher une heure qui est 5 heures avant l'heure actuelle, toutes les secondes.
+Tout comme dans le script précédent, sleep 1 fait une pause d'une seconde.
+echo -n ’toto ’ va imprimer le mot "toto" suivi d'un espace, sans passer à la ligne.
+date --date ’5 hour ago’ +%T va calculer et imprimer l'heure qui était 5 heures avant l'heure actuelle, au format HH:MM:SS.
+La combinaison de ces commandes fera en sorte que le script imprime "toto" suivi de cette heure recalculée chaque seconde, sans passer à une nouvelle ligne.
 
 ## 4 Exercice 3 : les tubes
 
