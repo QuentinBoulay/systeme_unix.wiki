@@ -295,7 +295,10 @@ Et pour le kern.log :
 
 * La commande `tail -f` permet d'afficher en temp réel les lignes qui ont été ajoutées dans un fichier.
 
-- A quoi sert le fichier `"/etc/logrotate.conf"` ?
+* A quoi sert le fichier `"/etc/logrotate.conf"` ?
+
+Il permet de compresser les fichiers journaux présents dans `/var/log`.
+IL fait deux opérations : rotation (archive le fichier de log sous un autre nom et supprime la plus ancienne archive) et compression (compresse le fichier de log avant de l'archiver).
 
 * La sortie de la commande `dmesg` :
 
