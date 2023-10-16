@@ -158,7 +158,7 @@ Pour voir la liste ordonnée de tous les processus ancêtres de la commande ps e
 => Output :
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/9539976f-e885-446f-a1b3-76865d06efb7)
 
-Puis, installer psmisc pour utiliser la commande pstree :
+Puis, installer `psmisc` pour utiliser la commande `pstree` :
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/ffeeb2d4-87c7-4493-b77e-b4b889a0d506)
 
@@ -181,6 +181,7 @@ Pour afficher un arbre des processus :
 * Pour afficher un résumer à l'aide de top, il faut utiliser la touche "h" lorsque la commande est lancée.
 
 => Output :
+
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/6e318766-ce64-44b6-b21a-64aa904daa71)
 
 Pour changer la couleur du rendu top : 'z'
@@ -194,14 +195,14 @@ Ensuite, il faut que je navigue dans les colonnes, jusqu'à la colonne RES (je p
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/26af4361-5bed-47c9-bfa6-d9468200dfa9)
 
-* J'ai installé htop avec apt install :
-apt install htop
+* J'ai installé `htop` avec `apt install` :
+`apt install htop`
 
-* Lancement de la commande htop :
+* Lancement de la commande `htop` :
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/d39fc66b-1ace-46e8-9bf1-2be36d72879b)
 
-L'avantage de htop est qu'il fournit une interface plus pratique et lisible, notamment avec l'utilisation de la souris.
+L'avantage de `htop` est qu'il fournit une interface plus pratique et lisible, notamment avec l'utilisation de la souris.
 
 
 ## 3 Exercice 2 : Arrêt d’un processus
@@ -210,7 +211,7 @@ L'avantage de htop est qu'il fournit une interface plus pratique et lisible, not
 
 https://www.malekal.com/commande-jobs-fg-et-bg-sur-linux-utilisations-et-exemples/
 
-Utilisation de ps et kill :
+Utilisation de `ps` et `kill` :
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/847940a5-7335-4a82-95d4-a8a15e6b2888)
 
