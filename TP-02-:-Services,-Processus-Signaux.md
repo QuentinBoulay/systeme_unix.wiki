@@ -132,11 +132,11 @@ Après quelques recherches sur internet, j'ai vu qu'il existait une autre comman
 
 * Pour connaître le nombre approximatif de processus créés depuis le démarrage de ma machine j'ai utilisé la commande suivante :
 
-`ps -e --no-headers | wc -l`
+`ps -e --sort pid`
 
 => Output :
 
-![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/d887d768-af77-414b-b05f-cb9c3178c137)
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/2d6374ee-b091-4baa-a505-c51ff26c6118)
 
 2. Pour voir le processus père d'un processus, nous utilisons les arguments de la commande ps (permet d'indiquer des colonnes de sorties individuelles) :
 
@@ -153,6 +153,7 @@ Pour voir la liste ordonnée de tous les processus ancêtres de la commande ps e
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/ebf03fdb-d5bc-47a4-b1b3-3675a4c413fe)
 
 3. Connaître le package de la commande pstree :
+
 `apt search pstree`
 
 => Output :
@@ -294,7 +295,12 @@ Et pour le kern.log :
 
 * Le service cron est un démon qui permet de lancer des commandes différées
 
-* La commande `tail -f` permet d'afficher en temp réel les lignes qui ont été ajoutées dans un fichier.
+* La commande `tail -f` permet d'afficher en temp réel les lignes qui ont été ajoutées dans un fichier. Il n'y a pas de fichier `/var/log/messages` donc j'ai fais le test sur le fichier `syslog` :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/0f02df33-058a-4539-8a92-6287526bc06f)
+
+
+
 
 * A quoi sert le fichier `"/etc/logrotate.conf"` ?
 
