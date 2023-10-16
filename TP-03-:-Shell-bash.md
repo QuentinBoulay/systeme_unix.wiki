@@ -43,3 +43,11 @@ Sinon, nous pouvons utiliser la commande `bash` :
 
 1. 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/30063add-d1f9-4080-a157-53171afd43a6)
+
+2.
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/1ce024c0-968c-4053-99c6-0f4f77015112)
+
+3.
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/3c168cf6-1061-47ff-84b1-ec9c4250a53b)
+
+
