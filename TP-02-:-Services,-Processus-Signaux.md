@@ -293,6 +293,24 @@ Et pour le kern.log :
 
 * Le service cron est un démon qui permet de lancer des commandes différées
 
+* La commande `tail -f` permet d'afficher en temp réel les lignes qui ont été ajoutées dans un fichier.
+
+- A quoi sert le fichier `"/etc/logrotate.conf"` ?
+
+* La sortie de la commande `dmesg` :
+
+   * Le modèle de processeur linux :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/9ab85746-ded9-49d9-b22e-dbc6d4b01c9d)
+
+   * Les modèles de cartes réseaux :
+
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/84937689-46de-46e2-8dbb-a4f526acdb2c)
+
+
+
+
+
 
 
 
