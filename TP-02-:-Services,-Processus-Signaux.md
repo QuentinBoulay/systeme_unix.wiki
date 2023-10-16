@@ -219,53 +219,58 @@ Utilisation de ps et kill :
 * Script date.sh :
 
 Il est conçu pour afficher l'heure actuelle toutes les secondes.
-La commande sleep 1 fait en sorte que le script se pause pour une seconde avant de répéter la boucle.
-echo -n ’date ’ va imprimer le mot "date" suivi d'un espace, sans passer à la ligne grâce à l'option -n.
-date +%T va imprimer l'heure actuelle au format HH:MM:SS.
+
+La commande `sleep 1` fait en sorte que le script se pause pour une seconde avant de répéter la boucle.
+`echo -n ’date ’` va imprimer le mot "date" suivi d'un espace, sans passer à la ligne grâce à l'option `-n`.
+`date +%T` va imprimer l'heure actuelle au format HH:MM:SS.
 La combinaison de ces commandes fera en sorte que le script imprime "date" suivi de l'heure actuelle chaque seconde, sans passer à une nouvelle ligne.
 
 
 * Script date-toto.sh :
 
 Il est conçu pour afficher une heure qui est 5 heures avant l'heure actuelle, toutes les secondes.
+
 Tout comme dans le script précédent, sleep 1 fait une pause d'une seconde.
-echo -n ’toto ’ va imprimer le mot "toto" suivi d'un espace, sans passer à la ligne.
-date --date ’5 hour ago’ +%T va calculer et imprimer l'heure qui était 5 heures avant l'heure actuelle, au format HH:MM:SS.
+`echo -n ’toto ’` va imprimer le mot "toto" suivi d'un espace, sans passer à la ligne.
+
+`date --date ’5 hour ago’ +%T` va calculer et imprimer l'heure qui était 5 heures avant l'heure actuelle, au format HH:MM:SS.
 La combinaison de ces commandes fera en sorte que le script imprime "toto" suivi de cette heure recalculée chaque seconde, sans passer à une nouvelle ligne.
 
 ## 4 Exercice 3 : les tubes
 
-cat permet de concaténer des fichiers et les afficher sur la sortie standard
-tee permet de lire depuis l'entrée standard et écrire sur la sortie standard et dans les fichiers
+1. `cat` permet de concaténer des fichiers et les afficher sur la sortie standard,
+2. `tee` permet de lire depuis l'entrée standard et écrire sur la sortie standard et dans les fichiers.
 
-* $ ls | cat :
+La différence c'est que `tee` va aller écrire sur la sortie standard sans pour autant afficher son résultat à l'utilisateur, comme cat. `Cat`sert uniquement pour l'affichage.
 
-* ls : Cette commande liste le contenu du répertoire courant.
-* | (pipe) : Ceci prend la sortie de la commande ls et la passe comme entrée à la commande suivante, cat.
-* cat : Cette commande affiche le contenu qu'elle reçoit en entrée. Donc ici, elle affiche la sortie de ls.
+* `$ ls | cat :`
 
-
-* $ ls -l | cat > liste :
-
-* ls -l : Cette commande liste le contenu du répertoire courant en format long, qui inclut des détails comme les permissions, le nombre de liens, le propriétaire, le groupe, la taille, et l'heure de la dernière modification.
-* | (pipe) : Ceci passe la sortie de ls -l à cat.
-* cat : Cette commande affiche le contenu qu'elle reçoit en entrée.
-* > : Ceci redirige la sortie de cat vers un fichier appelé liste, créant le fichier s'il n'existe pas ou l'écrasant s'il existe.
+   * `ls` : Cette commande liste le contenu du répertoire courant.
+   * `| (pipe) `: Ceci prend la sortie de la commande ls et la passe comme entrée à la commande suivante, cat.
+   * `cat `: Cette commande affiche le contenu qu'elle reçoit en entrée. Donc ici, elle affiche la sortie de ls.
 
 
-* $ ls -l | tee liste :
+* `$ ls -l | cat > liste :`
 
-* ls -l : Comme avant, cette commande liste le contenu du répertoire courant en format long.
-* | (pipe) : Ceci passe la sortie de ls -l à tee.
-* tee : Cette commande est utile pour afficher la sortie à la fois à l'écran et dans un fichier. Ici, elle écrit la sortie de ls -l dans un fichier appelé liste tout en affichant également la sortie à l'écran.
+   * `ls -l` : Cette commande liste le contenu du répertoire courant en format long, qui inclut des détails comme les permissions, le nombre de liens, le propriétaire, le groupe, la taille, et l'heure de la dernière modification.
+   * `| (pipe)` : Ceci passe la sortie de ls -l à cat.
+   * `cat` : Cette commande affiche le contenu qu'elle reçoit en entrée.
+   * `> `: Ceci redirige la sortie de cat vers un fichier appelé liste, créant le fichier s'il n'existe pas ou l'écrasant s'il existe.
 
-* $ ls -l | tee liste | wc -l :
 
-* ls -l : Comme avant, cette commande liste le contenu du répertoire courant en format long.
-* | (pipe) : Ceci passe la sortie de ls -l à tee.
-* tee : Comme avant, tee écrit la sortie de ls -l dans un fichier appelé liste tout en affichant également la sortie à l'écran.
-* | (pipe) : Ceci passe la sortie de tee à wc.
-* wc -l : La commande wc avec l'option -l compte le nombre de lignes dans son entrée. Donc ici, elle compte le nombre de lignes dans la sortie de tee, qui est également le nombre de lignes dans la sortie de ls -l.
+* `$ ls -l | tee liste :`
+
+   * `ls -l` : Comme avant, cette commande liste le contenu du répertoire courant en format long.
+   * `| (pipe)` : Ceci passe la sortie de ls -l à tee.
+   * `tee` : Cette commande est utile pour afficher la sortie à la fois à l'écran et dans un fichier. Ici, elle écrit la sortie de ls -l dans un fichier appelé liste tout en affichant également la sortie à l'écran.
+
+* `$ ls -l | tee liste | wc -l :`
+
+   * `ls -l `: Comme avant, cette commande liste le contenu du répertoire courant en format long.
+   * `| (pipe)` : Ceci passe la sortie de ls -l à tee.
+   * `tee` : Comme avant, tee écrit la sortie de ls -l dans un fichier appelé liste tout en affichant également la sortie à l'écran.
+   * `| (pipe)` : Ceci passe la sortie de tee à wc.
+   * `wc -l` : La commande wc avec l'option -l compte le nombre de lignes dans son entrée. Donc ici, elle compte le nombre de lignes dans la sortie de tee, qui est également le nombre de lignes dans la sortie de ls -l.
 
 
 ## 5 Journal système rsyslog
