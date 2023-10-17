@@ -204,7 +204,7 @@ Utilisation de `ps` et `kill` :
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/847940a5-7335-4a82-95d4-a8a15e6b2888)
 
-* ** Script date.sh :**
+* **Script date.sh :**
 
 Il est conçu pour afficher l'heure actuelle toutes les secondes.
 
