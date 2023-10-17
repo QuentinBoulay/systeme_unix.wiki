@@ -191,7 +191,14 @@ L'avantage de `htop` est qu'il fournit une interface plus pratique et lisible, n
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/efddb7f8-234f-45b5-a06c-4e647a8da489)
 
-https://www.malekal.com/commande-jobs-fg-et-bg-sur-linux-utilisations-et-exemples/
+* **Commande jobs :**
+La commande jobs est utilisée pour lister les jobs qui sont en cours d'exécution ou suspendus dans le terminal courant. Chaque job est associé à un numéro de job, qui peut être utilisé pour manipuler le job avec les commandes fg et bg.
+
+* **Commande fg :**
+La commande fg (foreground) permet de ramener un job suspendu ou en arrière-plan au premier plan. Ainsi, le job reprend son exécution et occupe le terminal jusqu'à son achèvement ou jusqu'à ce qu'il soit suspendu à nouveau. Vous pouvez spécifier le job que vous souhaitez ramener au premier plan en utilisant son numéro de job, comme ceci : fg %1 (où 1 est le numéro du job).
+
+* **Commande bg :**
+La commande bg (background) est utilisée pour continuer l'exécution d'un job suspendu en arrière-plan, libérant ainsi le terminal pour d'autres utilisations. Comme avec fg, vous pouvez spécifier le job que vous souhaitez placer en arrière-plan en utilisant son numéro de job, comme ceci : bg %1.
 
 Utilisation de `ps` et `kill` :
 
