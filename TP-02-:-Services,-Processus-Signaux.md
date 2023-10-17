@@ -204,9 +204,7 @@ Utilisation de `ps` et `kill` :
 
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/847940a5-7335-4a82-95d4-a8a15e6b2888)
 
-* Expliquer les deux scripts `.sh` :
-
-* Script date.sh :
+*** Script date.sh :**
 
 Il est conçu pour afficher l'heure actuelle toutes les secondes.
 
@@ -216,7 +214,7 @@ La commande `sleep 1` fait en sorte que le script se pause pour une seconde avan
 La combinaison de ces commandes fera en sorte que le script imprime "date" suivi de l'heure actuelle chaque seconde, sans passer à une nouvelle ligne.
 
 
-* Script date-toto.sh :
+*** Script date-toto.sh :**
 
 Il est conçu pour afficher une heure qui est 5 heures avant l'heure actuelle, toutes les secondes.
 
