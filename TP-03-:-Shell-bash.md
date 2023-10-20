@@ -50,4 +50,21 @@ Sinon, nous pouvons utiliser la commande `bash` :
 3.
 ![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/3c168cf6-1061-47ff-84b1-ec9c4250a53b)
 
+4.
+![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/5bcf8ccd-11af-419a-8bba-4fedcc434ef3)
+
+5.
+5.1 :
+#!/bin/bash
+
+`for user in `cut -d ':' -f 3 /etc/passwd`;`
+        `do `
+                `if [ $user -ge 100 ]; then`
+                        `echo `cat /etc/passwd | cut -d ':' -f 1-3 /etc/passwd | grep $user`;`
+                `fi`
+`done`
+
+5.2 :
+
+
 
