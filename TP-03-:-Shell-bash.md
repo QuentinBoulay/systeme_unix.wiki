@@ -1,47 +1,6 @@
 # TP 03 : Shell bash
 
-## 1. Pourquoi utiliser bash ?
-
-## 2. Autres versions de shell
-
-## 3. Shell ou Python ?
-
-## 4. Les mauvais côtés des shell
-
-## 5. Scripts
-
-Au début de chaque script, il faut mettre en commentaire le chemin vers le programme qui exécutera notre script. Dans notre cas, nous récupérons le chemin de bash :
-
-which bash
-
-=> Output :
-
-![image](https://github.com/QuentinBoulay/systeme_unix/assets/63411603/908f8520-e090-4801-a818-7f70659c9340)
-
-Pour exécuter un script bash, il y a 2 possibilités. Si nous avons les drroits d'exécution et de lecture sur le fichier, nous pouvons faire appel à l'exécutable directement avec :
-
-`./nomscript`
-
-Sinon, nous pouvons utiliser la commande `bash` :
-
-`bash nomdufichieir.sh `
-
-
-
-## 6. Paramètres
-
-## 7. Instructions
-
-## 8. Les tests
-
-### 8.1 Test de fichiers
-### 8.2 Tests de chaines
-### 8.3 Tests binaires
-
-
 ## Exercices
-
-# TP3
 
 1. Le premier code est un script Bash qui affiche des informations sur les paramètres passés en ligne de commande. Il affiche le nombre de paramètres, le nom du script, le troisième paramètre et la liste complète des paramètres.
     
