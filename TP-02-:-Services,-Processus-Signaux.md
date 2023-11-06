@@ -1,5 +1,8 @@
 # TP 02: Services, Processus Signaux
 
+> MEMO : 
+> droit 't' : le droit t sur les répertoire permet aux utilisateurs de pouvoir créer des fichiers, mais seul le propriétaire du dossier peut supprimer
+
 > SOURCES :
 
 > * Comment Générer une Clé SSH Facilement (2023), [Hostinger](https://linux.developpez.com/formation_debian/ssh.html)
