@@ -105,7 +105,7 @@
     fi
     ```
     
-5. Le cinquième code est un script Bash qui affiche les informations des utilisateurs dont l'UID est supérieur ou égal à 100 en se basant sur le fichier /etc/passwd.
+5. Le cinquième code est un script Bash qui affiche les informations des utilisateurs dont l'UID est supérieur ou égal à 100 en se basant sur le fichier /etc/passwd.  `cut -d ':' -f 3 /etc/passwd` est utilisée pour extraire la troisième colonne de ce fichier, séparée par des deux-points (:). Cette colonne contient les identifiants numériques des utilisateurs (UIDs).
     
     ```bash
     #!/bin/bash
@@ -118,7 +118,12 @@
     done
     ```
     
-6. Le sixième code est un script Bash similaire au cinquième code, mais utilise la commande `awk` pour filtrer et afficher les informations des utilisateurs dont l'UID est supérieur ou égal à 100.
+6. Le sixième code est un script Bash similaire au cinquième code, mais utilise la commande `awk` pour filtrer et afficher les informations des utilisateurs dont l'UID est supérieur ou égal à 100. 
+
+Utilisation de awk pour filtrer et formater les données : `awk -F: ' > 100 {print ":"}' /etc/passwd` est la commande principale ici. Elle traite le fichier /etc/passwd :
+
+    * `-F`: définit le séparateur de champ sur `:` (car les champs dans /etc/passwd sont séparés par des deux-points).
+    * ` > 100 {print ":"}` est une action awk. Pour chaque ligne (chaque utilisateur dans /etc/passwd), si le troisième champ (l'UID de l'utilisateur) est supérieur à 100, awk imprime l'UID et le nom d'utilisateur (premier champ), séparés par `:`.
     
     ```bash
     #!/bin/bash
