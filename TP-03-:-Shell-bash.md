@@ -122,9 +122,8 @@
 
 Utilisation de awk pour filtrer et formater les données : `awk -F: ' > 100 {print ":"}' /etc/passwd` est la commande principale ici. Elle traite le fichier /etc/passwd : 
 
-
-    * `-F`: définit le séparateur de champ sur `:` (car les champs dans /etc/passwd sont séparés par des deux-points).
-    * ` > 100 {print ":"}` est une action awk. Pour chaque ligne (chaque utilisateur dans /etc/passwd), si le troisième champ (l'UID de l'utilisateur) est supérieur à 100, awk imprime l'UID et le nom d'utilisateur (premier champ), séparés par `:`.
+`-F`: définit le séparateur de champ sur `:` (car les champs dans /etc/passwd sont séparés par des deux-points).
+` > 100 {print ":"}` est une action awk. Pour chaque ligne (chaque utilisateur dans /etc/passwd), si le troisième champ (l'UID de l'utilisateur) est supérieur à 100, awk imprime l'UID et le nom d'utilisateur (premier champ), séparés par `:`.
     
     ```bash
     #!/bin/bash
