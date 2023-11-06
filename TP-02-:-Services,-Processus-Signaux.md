@@ -1,7 +1,8 @@
 # TP 02: Services, Processus Signaux
 
 > MEMO : 
-> droit 't' : le droit t sur les répertoire permet aux utilisateurs de pouvoir créer des fichiers, mais seul le propriétaire du dossier peut supprimer
+> * droit 't' : le droit t sur les répertoire permet aux utilisateurs de pouvoir créer des fichiers, mais seul le propriétaire du dossier peut supprimer
+> systemctl status ssh : pour vérifier l'état d'un service
 
 > SOURCES :
 
